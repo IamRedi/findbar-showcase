@@ -16,6 +16,16 @@ GeoFindbar is the owner-approved name for the existing SEO and GEO (Generative E
 
 Historical screenshots below retain the previous Findbar branding and their original dates. The rename does not imply a new audit, improved rankings or a change in pilot readiness. The brand refresh is published through [application PR11](https://github.com/IamRedi/findbar/pull/11). The [portfolio link migration, PR72](https://github.com/IamRedi/redion-portfolio-/pull/72), has also passed the independent KiDraht DNS/TLS and seven-language route checks. The owner approved both publications on 9 November 2026. PR11 and PR72 are merged; Railway and Vercel production deployments succeeded. The four-language public site and portfolio buttons passed live HTTPS checks and desktop/mobile review. The matching GitHub About/homepage is published; the private Studio runtime was not redeployed.
 
+## Local listing service · 30 December 2026
+
+The public website now also presents an assisted local listing service, in DE/EN/SQ/IT:
+
+- **Find and check:** existing listings, duplicate profiles and outdated details such as address, opening hours, categories and photos.
+- **Correct and complete:** corrections and missing free listings are prepared; changes are made with approval and the appropriate access.
+- **Keep up to date:** recurring checks of details, reviews and comments on authorised channels, with replies prepared for approval.
+
+The first check is free and the scope is agreed individually. This is a human-assisted service, not an automated Studio feature. It makes no claim about Google ranking, reach or revenue, and the Beta / readiness 70 status is unchanged.
+
 <!-- PRESENTATION_FIRST_PUBLICATION_76F8B3EAC1CF -->
 ## Public product website · 4 November 2026
 
