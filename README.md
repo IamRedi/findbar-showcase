@@ -16,6 +16,18 @@ GeoFindbar is the owner-approved name for the existing SEO and GEO (Generative E
 
 Historical screenshots below retain the previous Findbar branding and their original dates. The rename does not imply a new audit, improved rankings or a change in pilot readiness. The brand refresh is published through [application PR11](https://github.com/IamRedi/findbar/pull/11). The [portfolio link migration, PR72](https://github.com/IamRedi/redion-portfolio-/pull/72), has also passed the independent KiDraht DNS/TLS and seven-language route checks. The owner approved both publications on 9 November 2026. PR11 and PR72 are merged; Railway and Vercel production deployments succeeded. The four-language public site and portfolio buttons passed live HTTPS checks and desktop/mobile review. The matching GitHub About/homepage is published; the private Studio runtime was not redeployed.
 
+## Geo 360 website and WhatsApp intake · 2 January 2027
+
+The public website has been redesigned around **Geo 360**, one assisted service presented in DE/EN/SQ/IT with day and night views:
+
+![GeoFindbar public website, English day view](docs/assets/geofindbar-geo360-en.jpg)
+
+- **One overview:** website, Google and AI visibility, marketing, apps and ongoing care, with examples by industry and dated website checks.
+- **Free check request:** the request is stored first. The visitor then gets a prepared WhatsApp message and decides whether to send it; the website sends no WhatsApp message itself.
+- **Scope before work:** the first check is free, and further work is agreed individually.
+
+Industry examples on the website illustrate possible uses. Geo 360 is a human-assisted service, not an automated Studio feature, and makes no claim about Google ranking or reach. The private Studio and the Beta / readiness 70 status are unchanged.
+
 ## Local listing service · 30 December 2026
 
 The public website now also presents an assisted local listing service, in DE/EN/SQ/IT:
